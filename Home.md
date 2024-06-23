@@ -144,7 +144,7 @@ td
 Proposals | DVT | Verible
 -- | -- | --
 Add Port | ☑ | ☐
-Add Signal to Sensitivity List | ☑ | ☐
+Add to Sensitivity List | ☑ | ☐
 Create File From Build Configuration Editor | ☑ | ☐
 Declare Variable | ☑ | ☐
 Did You Mean | ☑ | ☐
